@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+title: "Refiner ranking in PyTorch"
+message: "Please cite the paper when using Refiner in research."
+type: software
+version: "0.1.0"
+license: MIT
+authors:
+  - name: Refiner ranking contributors
+preferred-citation:
+  type: article
+  title: "Latent Residual Reasoning for Ranking in Generative Recommendation"
+  authors:
+    - family-names: Shi
+      given-names: Haihan
+    - family-names: Han
+      given-names: Ruidong
+    - family-names: Wang
+      given-names: Wenjie
+    - family-names: Chen
+      given-names: Shangyu
+    - family-names: Dai
+      given-names: Sunhao
+    - family-names: Li
+      given-names: Yongqi
+    - family-names: Li
+      given-names: Yangyang
+    - family-names: Jiang
+      given-names: Fei
+    - family-names: Lin
+      given-names: Wei
+    - family-names: Feng
+      given-names: Fuli
+    - family-names: He
+      given-names: Xiangnan
+  journal: arXiv
+  year: 2026
+  url: "https://arxiv.org/abs/2610.36890"

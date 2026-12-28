@@ -1,0 +1,26 @@
+{
+  "seed": 2026,
+  "tasks": [
+    "click"
+  ],
+  "model": {
+    "width": 128,
+    "heads": 2,
+    "layers": 2,
+    "length": 50
+  },
+  "refiner": {
+    "steps": 1,
+    "queries": 4,
+    "rank": 32,
+    "alpha": 64,
+    "direct": false
+  },
+  "train": {
+    "epochs": 4,
+    "adapt_epochs": 3,
+    "batch": 64,
+    "base_lr": 0.001,
+    "adapter_lr": 0.0005
+  }
+}
